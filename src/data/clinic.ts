@@ -161,6 +161,7 @@ export const temas: Tema[] = [
     comoAjuda: [
       "Na terapia, a gente observa o que dispara a ansiedade, como o corpo reage e quais pensamentos sustentam o ciclo. Com a Terapia Cognitivo-Comportamental, você aprende ferramentas práticas, como respiração, reorganização de pensamentos e exposição gradual.",
       "Ao mesmo tempo, há espaço para entender de onde vem essa vigilância toda: histórias, cobranças e vínculos. Tudo no seu ritmo, sem forçar nada.",
+      "Quando o corpo adoece junto com as emoções (as chamadas doenças psicossomáticas), a terapia ajuda a entender essa ligação. Ela caminha ao lado do acompanhamento médico, nunca no lugar dele.",
     ],
     mensagem: "Olá, Patrícia! Vim pelo seu site e gostaria de conversar sobre ansiedade.",
   },
@@ -277,6 +278,7 @@ export const temas: Tema[] = [
 ];
 
 export const outrosTemas = [
+  "Doenças psicossomáticas",
   "Estresse e sobrecarga mental",
   "Processos de luto",
   "Divórcio e términos",
