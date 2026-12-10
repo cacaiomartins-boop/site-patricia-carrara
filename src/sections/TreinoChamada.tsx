@@ -2,7 +2,7 @@ import { useRef } from "react";
 import { treinoChamada } from "../data/clinic";
 import { Ancora } from "../components/Ancora";
 import { IconeSeta } from "../components/Icones";
-import { LigueOsPontos } from "../components/LigueOsPontos";
+import { Desenho } from "../components/art/Desenho";
 import { useRevelar } from "../motion/useRevelar";
 
 export function TreinoChamada() {
@@ -27,8 +27,8 @@ export function TreinoChamada() {
             {treinoChamada.botao} <IconeSeta />
           </Ancora>
         </div>
-        <div data-reveal className="cartao p-5 shadow-[0_30px_60px_-44px_rgba(29,61,72,0.55)] sm:p-8">
-          <LigueOsPontos />
+        <div data-reveal className="flex justify-center">
+          <Desenho nome="constelacao" desenhar className="h-56 w-56 text-mar sm:h-72 sm:w-72" />
         </div>
       </div>
     </section>

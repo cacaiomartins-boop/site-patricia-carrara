@@ -21,7 +21,7 @@ export function metaDe(rota: string): Meta {
     return {
       titulo: "Treino cognitivo leve, sem ansiedade (em breve) | Patrícia Carrara",
       descricao:
-        "Um espaço de jogos leves para treinar atenção, percepção e memória, pensado para pessoas neurodivergentes. Em construção pela psicóloga Patrícia Carrara.",
+        "Um espaço de atividades leves para treinar atenção, percepção e memória, pensado para pessoas neurodivergentes. Em construção pela psicóloga Patrícia Carrara.",
       indexar: true,
     };
   if (rota === "/privacidade")

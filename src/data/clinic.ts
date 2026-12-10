@@ -367,7 +367,7 @@ export const treinoChamada = {
   chapeu: "Em breve",
   titulo: ["Treino cognitivo ", "sem pressão"],
   texto:
-    "Estou preparando um espaço de jogos leves para treinar atenção, percepção e memória, pensado para quem é neurodivergente e para crianças e adultos que odeiam teste. Enquanto fica pronto, experimente ligar as estrelas ao lado.",
+    "Estou preparando um espaço de atividades leves para treinar atenção, percepção e memória, pensado para quem é neurodivergente e para crianças e adultos que odeiam teste. Ainda está em construção.",
   botao: "Conhecer a ideia",
 };
 
@@ -377,12 +377,11 @@ export const treino = {
   intro:
     "Muitas plataformas de treino cognitivo deixam a pessoa mais ansiosa do que já estava: testes, cronômetro, nota. Estou construindo outra coisa, um espaço para brincar e se desenvolver no seu ritmo.",
   principios: [
-    { nome: "Entra quem quer", texto: "Nada de teste obrigatório na porta. Você escolhe se quer jogar ou se prefere um mapa do que treinar.", desenho: "dois" as DesenhoNome },
+    { nome: "Entra quem quer", texto: "Nada de teste obrigatório na porta. Você escolhe se quer participar e no seu ritmo.", desenho: "dois" as DesenhoNome },
     { nome: "Cores calmas, com um toque de alegria", texto: "Nem sem graça, nem colorido demais: um equilíbrio pensado para quem se confunde ou se sobrecarrega fácil.", desenho: "sol" as DesenhoNome },
-    { nome: "Atenção, percepção e memória", texto: "Jogos curtos e leves, para crianças e adultos, que treinam o que você quiser fortalecer.", desenho: "constelacao" as DesenhoNome },
+    { nome: "Atenção, percepção e memória", texto: "Atividades curtas e leves, para crianças e adultos, que treinam o que você quiser fortalecer.", desenho: "constelacao" as DesenhoNome },
   ],
-  jogoTitulo: "Um gostinho: ligue as estrelas",
-  jogoTexto: "Toque nas estrelas em ordem, do 1 ao 7. Sem tempo, sem nota, sem erro: se errar, é só tentar de novo.",
+  avisoTitulo: "Em breve por aqui",
   aviso:
     "Esse espaço é complementar e não substitui a terapia nem avaliação profissional. Ainda está em construção: o conteúdo e a data de lançamento serão avisados por aqui e pelo Instagram.",
   botao: "Quero ser avisado(a)",
@@ -419,7 +418,7 @@ export const faq = [
   },
   {
     p: "O que é o treino cognitivo?",
-    r: "É um espaço de jogos leves que estou construindo, para treinar atenção, percepção e memória sem teste e sem cobrança. Ainda não está no ar, mas você pode conhecer a ideia no menu.",
+    r: "É um espaço de atividades leves que estou construindo, para treinar atenção, percepção e memória sem teste e sem cobrança. Ainda não está no ar, mas você pode conhecer a ideia no menu.",
   },
 ];
 

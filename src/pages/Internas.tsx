@@ -13,7 +13,6 @@ import { Desenho } from "../components/art/Desenho";
 import { Trilha } from "../components/art/Marca";
 import { BotaoWhats } from "../components/Botoes";
 import { IconeSeta } from "../components/Icones";
-import { LigueOsPontos } from "../components/LigueOsPontos";
 import { useRevelar } from "../motion/useRevelar";
 
 function Cabeca({
@@ -191,25 +190,17 @@ export function PaginaTreino() {
       </section>
 
       <section className="secao bg-papel">
-        <div className="container-site grid items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
-          <div>
-            <h2 data-titulo className="titulo">
-              {treino.jogoTitulo}
-            </h2>
-            <p data-reveal className="mt-5 max-w-md text-tinta/85">
-              {treino.jogoTexto}
-            </p>
-            <p data-reveal className="mt-6 max-w-md text-[14px] text-suave">
-              {treino.aviso}
-            </p>
-            <div data-reveal className="mt-8">
-              <BotaoWhats mensagem={mensagens.treino} origem="treino">
-                {treino.botao}
-              </BotaoWhats>
-            </div>
-          </div>
-          <div data-reveal className="cartao p-5 shadow-[0_30px_60px_-44px_rgba(29,61,72,0.55)] sm:p-8">
-            <LigueOsPontos />
+        <div className="container-site max-w-2xl text-center">
+          <h2 data-titulo className="titulo">
+            {treino.avisoTitulo}
+          </h2>
+          <p data-reveal className="mx-auto mt-5 max-w-lg text-[14px] text-suave">
+            {treino.aviso}
+          </p>
+          <div data-reveal className="mt-8">
+            <BotaoWhats mensagem={mensagens.treino} origem="treino">
+              {treino.botao}
+            </BotaoWhats>
           </div>
         </div>
       </section>
