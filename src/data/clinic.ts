@@ -18,6 +18,7 @@ export const clinic = {
   siteUrl: "", // PENDENTE: domínio (ex.: https://www.patriciacarrara.com.br)
   foto: "/img/patricia.webp",
   fotoPequena: "/img/patricia-sm.webp",
+  fotoSobre: "/img/patricia-sobre.webp", // segunda foto, usada na seção "Sobre"
   atende: "Online, de onde você estiver",
   // O Doctoralia mostra um consultório presencial em Hortolândia (Bewell). Ela disse que mora em
   // Recife, então o site está só online. PENDENTE: confirmar se ainda atende presencial.

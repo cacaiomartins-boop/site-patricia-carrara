@@ -14,12 +14,12 @@ export function Sobre() {
         <div data-reveal className="relative mx-auto w-full max-w-[22rem] lg:max-w-none">
           <div className="arco relative mx-auto aspect-[3/4] w-full max-w-[24rem] overflow-hidden bg-bruma">
             <img
-              src={clinic.fotoPequena}
-              width={560}
-              height={800}
+              src={clinic.fotoSobre}
+              width={640}
+              height={640}
               alt={`${clinic.nome}, psicóloga`}
               loading="lazy"
-              className="absolute inset-0 h-full w-full object-cover object-top"
+              className="absolute inset-0 h-full w-full object-cover object-center"
             />
           </div>
           <Desenho nome="lua" className="flutua absolute -left-2 -top-8 h-20 w-20 text-mar sm:-left-10 sm:h-24 sm:w-24" />
