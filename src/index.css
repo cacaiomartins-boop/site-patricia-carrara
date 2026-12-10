@@ -82,6 +82,12 @@
     position: relative;
     padding-block: clamp(72px, 12svh, 140px);
   }
+  /* Computador: seções mais compactas, para caberem na altura da tela sem rolar dentro delas */
+  @media (min-width: 1024px) and (min-height: 600px) {
+    .secao {
+      padding-block: clamp(52px, 7.5svh, 110px);
+    }
+  }
   @media (min-width: 1024px) and (min-height: 640px) {
     .fit-section {
       min-height: 100svh;
@@ -110,6 +116,11 @@
   }
   .titulo {
     font-size: clamp(2.25rem, min(4.6vw, 8svh), 4.25rem);
+  }
+  @media (min-width: 1024px) and (min-height: 600px) {
+    .titulo {
+      font-size: clamp(2.25rem, min(4.2vw, 7.2svh), 4.25rem);
+    }
   }
   .titulo em,
   .destaque {
@@ -415,4 +426,34 @@ html.motion:not(.sem-motion) .palavra {
 }
 html.motion .faixa {
   animation: correr 46s linear infinite;
+}
+
+/* Telas de computador baixas (ex.: notebook 1352x658): um pouco mais compacto ainda */
+@media (min-width: 1024px) and (min-height: 600px) and (max-height: 720px) {
+  .secao {
+    padding-block: 40px;
+  }
+  #contato {
+    padding-block: 36px;
+  }
+  #como-funciona ol {
+    margin-top: 1rem;
+  }
+  #como-funciona .bg-bruma {
+    margin-top: 1.25rem;
+    padding-block: 1.25rem;
+  }
+  #contato .cartao-form {
+    padding: 1.25rem 1.75rem;
+  }
+  #contato .cartao-form button {
+    padding: 4px 12px;
+    font-size: 13px;
+  }
+  #contato .cartao-form > div[role="group"] {
+    gap: 6px;
+  }
+  #contato .cartao-form > p:last-child {
+    margin-top: 0.6rem;
+  }
 }

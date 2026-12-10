@@ -34,14 +34,14 @@ export function Sobre() {
             {sobre.titulo[0]}
             <em>{sobre.titulo[1]}</em>
           </h2>
-          <div className="mt-6 space-y-4 text-[1.04rem] text-tinta/85">
+          <div className="mt-6 space-y-4 text-[1.04rem] text-tinta/85 lg:mt-[clamp(1rem,3svh,1.5rem)] lg:space-y-[clamp(0.6rem,1.8svh,1rem)]">
             {sobre.paragrafos.map((p) => (
               <p key={p} data-reveal>
                 {p}
               </p>
             ))}
           </div>
-          <dl data-grupo className="mt-9 grid gap-x-8 gap-y-5 sm:grid-cols-2">
+          <dl data-grupo className="mt-9 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:mt-[clamp(1.25rem,3.5svh,2.25rem)] lg:gap-y-[clamp(0.6rem,2svh,1.25rem)]">
             {sobre.dados.map((d) => (
               <div key={d.rotulo} className="border-t border-linha pt-3">
                 <dt className="text-[11.5px] font-semibold uppercase tracking-[0.2em] text-ambar">{d.rotulo}</dt>
@@ -54,7 +54,7 @@ export function Sobre() {
             href={clinic.doctoralia}
             target="_blank"
             rel="noopener noreferrer"
-            className="link-fio mt-8"
+            className="link-fio mt-8 lg:mt-[clamp(1rem,3svh,2rem)]"
           >
             {sobre.linkDoctoralia}
           </a>

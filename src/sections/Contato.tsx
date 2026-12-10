@@ -54,10 +54,10 @@ export function Contato() {
       id="contato"
       data-fundo="escuro"
       data-esconde-whats
-      className="tom-escuro grao relative overflow-hidden bg-noite py-[clamp(72px,12svh,130px)]"
+      className="tom-escuro grao relative overflow-hidden bg-noite py-[clamp(72px,12svh,130px)] lg:py-[clamp(40px,5.5svh,96px)]"
     >
       <Desenho nome="constelacao" className="absolute -left-10 top-10 h-56 w-56 text-mel/15" />
-      <div className="container-site relative grid items-start gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
+      <div className="container-site relative grid items-start gap-12 lg:grid-cols-[0.75fr_1.25fr] lg:gap-16">
         <div>
           <p data-reveal className="chapeu">
             {contato.chapeu}
@@ -89,7 +89,7 @@ export function Contato() {
           </div>
         </div>
 
-        <div data-reveal className="rounded-[1.75rem] bg-creme p-6 text-tinta shadow-[0_40px_80px_-40px_rgba(0,0,0,0.6)] sm:p-9">
+        <div data-reveal className="cartao-form rounded-[1.75rem] bg-creme p-6 text-tinta shadow-[0_40px_80px_-40px_rgba(0,0,0,0.6)] sm:p-9 lg:p-[clamp(1.5rem,3.6svh,2.25rem)]">
           <p className="font-serif text-[1.45rem] leading-tight text-petroleo">{conversa.pergunta1}</p>
           <p className="mt-1 text-[13.5px] text-suave">{conversa.dica1}</p>
           <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label={conversa.pergunta1}>
@@ -101,7 +101,7 @@ export function Contato() {
                   type="button"
                   aria-pressed={ativo}
                   onClick={() => alternar(o)}
-                  className={`rounded-full border px-4 py-2 text-[14px] font-semibold transition-colors ${
+                  className={`rounded-full border px-4 py-2 text-[14px] lg:py-[clamp(0.3rem,0.9svh,0.5rem)] font-semibold transition-colors ${
                     ativo
                       ? "border-petroleo bg-petroleo text-creme"
                       : "border-linha bg-papel text-petroleo hover:border-petroleo/50"
@@ -113,7 +113,7 @@ export function Contato() {
             })}
           </div>
 
-          <p className="mt-7 font-serif text-[1.2rem] leading-tight text-petroleo">{conversa.pergunta2}</p>
+          <p className="mt-7 font-serif text-[1.2rem] leading-tight text-petroleo lg:mt-[clamp(0.9rem,2.6svh,1.75rem)]">{conversa.pergunta2}</p>
           <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label={conversa.pergunta2}>
             {conversa.periodos.map((p) => (
               <button
@@ -121,7 +121,7 @@ export function Contato() {
                 type="button"
                 aria-pressed={periodo === p}
                 onClick={() => setPeriodo(periodo === p ? "" : p)}
-                className={`rounded-full border px-4 py-2 text-[14px] font-semibold transition-colors ${
+                className={`rounded-full border px-4 py-2 text-[14px] lg:py-[clamp(0.3rem,0.9svh,0.5rem)] font-semibold transition-colors ${
                   periodo === p
                     ? "border-petroleo bg-petroleo text-creme"
                     : "border-linha bg-papel text-petroleo hover:border-petroleo/50"
@@ -132,12 +132,12 @@ export function Contato() {
             ))}
           </div>
 
-          <label className="mt-7 block text-[14px] font-semibold text-petroleo" htmlFor="livre">
+          <label className="mt-7 lg:mt-[clamp(0.9rem,2.6svh,1.75rem)] block text-[14px] font-semibold text-petroleo" htmlFor="livre">
             Quer contar mais? <span className="font-normal text-suave">(opcional)</span>
           </label>
           <textarea
             id="livre"
-            rows={3}
+            rows={2}
             maxLength={400}
             value={livre}
             onChange={(e) => setLivre(e.target.value)}
