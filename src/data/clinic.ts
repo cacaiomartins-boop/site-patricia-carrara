@@ -162,7 +162,8 @@ export const temas: Tema[] = [
     comoAjuda: [
       "Na terapia, a gente observa o que dispara a ansiedade, como o corpo reage e quais pensamentos sustentam o ciclo. Com a Terapia Cognitivo-Comportamental, você aprende ferramentas práticas, como respiração, reorganização de pensamentos e exposição gradual.",
       "Ao mesmo tempo, há espaço para entender de onde vem essa vigilância toda: histórias, cobranças e vínculos. Tudo no seu ritmo, sem forçar nada.",
-      "Quando o corpo adoece junto com as emoções (as chamadas doenças psicossomáticas), a terapia ajuda a entender essa ligação. Ela caminha ao lado do acompanhamento médico, nunca no lugar dele. Nesse trabalho, também uso a metodologia 7 Curas (7Healings), criada pela Dra. Roberta Rocco, como complemento ao acompanhamento psicológico.",
+      "Quando o corpo adoece junto com as emoções (as chamadas doenças psicossomáticas), a terapia ajuda a entender essa ligação. Ela caminha ao lado do acompanhamento médico, nunca no lugar dele.",
+      "7 Curas (7Healings): metodologia integrativa criada pela Dra. Roberta Rocco que busca a origem emocional dos sintomas. A partir das memórias registradas no corpo desde a gestação, a técnica identifica e libera traumas e conflitos que geram ansiedade, dores, insônia e outros desequilíbrios, ativando a autocura natural do corpo.",
     ],
     mensagem: "Olá, Patrícia! Vim pelo seu site e gostaria de conversar sobre ansiedade.",
   },
