@@ -43,11 +43,13 @@ const json = (o: unknown) => JSON.stringify(o).replace(/</g, "\\u003c");
 export function headDe(rota: string): string {
   const m = metaDe(rota);
   const base = clinic.siteUrl;
-  const url = base ? `${base}${rota === "/" ? "" : rota}` : "";
+  const url = base && m.indexar ? `${base}${rota === "/" ? "" : rota}` : "";
   const linhas = [
     `<title>${esc(m.titulo)}</title>`,
     `<meta name="description" content="${esc(m.descricao)}" />`,
   ];
+  if (clinic.googleVerificacao)
+    linhas.push(`<meta name="google-site-verification" content="${esc(clinic.googleVerificacao)}" />`);
   if (!m.indexar) linhas.push(`<meta name="robots" content="noindex" />`);
   if (url) linhas.push(`<link rel="canonical" href="${url}" />`);
   linhas.push(
@@ -68,14 +70,31 @@ export function headDe(rota: string): string {
       "@type": "ProfessionalService",
       name: `${clinic.titulo} ${clinic.nome}`,
       description: padrao.descricao,
+      telephone: `+${clinic.whatsapp}`,
+      availableLanguage: "pt-BR",
       areaServed: { "@type": "Country", name: "Brasil" },
+      employee: { "@id": `${base}/#pessoa` },
       knowsAbout: ["Ansiedade", "Neurodiversidade", "Terapia de casal", "Terapia Cognitivo-Comportamental", "Psicanálise"],
       sameAs: [clinic.instagram, clinic.doctoralia],
     };
     if (base) {
       negocio.url = base;
       negocio.image = `${base}/og.jpg`;
+      negocio["@id"] = `${base}/#negocio`;
     }
+    const pessoa: Record<string, unknown> = {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": `${base}/#pessoa`,
+      name: clinic.nome,
+      jobTitle: clinic.titulo,
+      identifier: clinic.crp,
+      url: base,
+      image: `${base}${clinic.foto}`,
+      telephone: `+${clinic.whatsapp}`,
+      worksFor: { "@id": `${base}/#negocio` },
+      sameAs: [clinic.instagram, clinic.doctoralia],
+    };
     const perguntas = {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -87,8 +106,19 @@ export function headDe(rota: string): string {
     };
     linhas.push(
       `<script type="application/ld+json">${json(negocio)}</script>`,
+      `<script type="application/ld+json">${json(pessoa)}</script>`,
       `<script type="application/ld+json">${json(perguntas)}</script>`
     );
+  } else if (m.indexar && base) {
+    const migalhas = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Início", item: base },
+        { "@type": "ListItem", position: 2, name: m.titulo.split(" | ")[0].split(":")[0], item: url },
+      ],
+    };
+    linhas.push(`<script type="application/ld+json">${json(migalhas)}</script>`);
   }
   return linhas.join("\n    ");
 }

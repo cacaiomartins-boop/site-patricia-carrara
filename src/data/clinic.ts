@@ -15,7 +15,8 @@ export const clinic = {
   instagramUsuario: "@psicologapatriciacarrara",
   doctoralia: "https://www.doctoralia.com.br/patricia-carrara/psicologo/paulista2",
   youtube: "",
-  siteUrl: "", // PENDENTE: domínio (ex.: https://www.patriciacarrara.com.br)
+  siteUrl: "https://www.patriciacarrara.com.br",
+  googleVerificacao: "2UeTwZ0hS9Dneg7FAUdSbNdr3t0cABKlh0TL_z8Gz4c", // Search Console
   foto: "/img/patricia.webp",
   fotoPequena: "/img/patricia-sm.webp",
   fotoSobre: "/img/patricia-sobre.webp", // segunda foto, usada na seção "Sobre"
