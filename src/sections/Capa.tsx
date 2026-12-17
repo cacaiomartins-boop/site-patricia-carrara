@@ -98,7 +98,7 @@ export function Capa() {
               srcSet={`${clinic.fotoPequena} 560w, ${clinic.foto} 760w`}
               sizes="(min-width: 1024px) 26rem, 80vw"
               width={760}
-              height={1086}
+              height={1013}
               alt={`${clinic.titulo} ${clinic.nome}`}
               fetchPriority="high"
               className="foto-img absolute inset-0 h-[112%] w-full object-cover object-top"

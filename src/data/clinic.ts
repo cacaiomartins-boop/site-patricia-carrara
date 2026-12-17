@@ -17,8 +17,8 @@ export const clinic = {
   youtube: "",
   siteUrl: "https://www.patriciacarrara.com.br",
   googleVerificacao: "2UeTwZ0hS9Dneg7FAUdSbNdr3t0cABKlh0TL_z8Gz4c", // Search Console
-  foto: "/img/patricia.webp",
-  fotoPequena: "/img/patricia-sm.webp",
+  foto: "/img/patricia-capa.webp",
+  fotoPequena: "/img/patricia-capa-sm.webp",
   fotoSobre: "/img/patricia-sobre.webp", // segunda foto, usada na seção "Sobre"
   atende: "Online, de onde você estiver",
   // O Doctoralia mostra um consultório presencial em Hortolândia (Bewell). Ela disse que mora em
@@ -162,7 +162,7 @@ export const temas: Tema[] = [
     comoAjuda: [
       "Na terapia, a gente observa o que dispara a ansiedade, como o corpo reage e quais pensamentos sustentam o ciclo. Com a Terapia Cognitivo-Comportamental, você aprende ferramentas práticas, como respiração, reorganização de pensamentos e exposição gradual.",
       "Ao mesmo tempo, há espaço para entender de onde vem essa vigilância toda: histórias, cobranças e vínculos. Tudo no seu ritmo, sem forçar nada.",
-      "Quando o corpo adoece junto com as emoções (as chamadas doenças psicossomáticas), a terapia ajuda a entender essa ligação. Ela caminha ao lado do acompanhamento médico, nunca no lugar dele.",
+      "Quando o corpo adoece junto com as emoções (as chamadas doenças psicossomáticas), a terapia ajuda a entender essa ligação. Ela caminha ao lado do acompanhamento médico, nunca no lugar dele. Nesse trabalho, também uso a metodologia 7 Curas (7Healings), criada pela Dra. Roberta Rocco, como complemento ao acompanhamento psicológico.",
     ],
     mensagem: "Olá, Patrícia! Vim pelo seu site e gostaria de conversar sobre ansiedade.",
   },
