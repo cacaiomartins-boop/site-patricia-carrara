@@ -139,6 +139,7 @@ export type Tema = {
   intro: string;
   sinais: string[];
   comoAjuda: string[];
+  destaque?: { chapeu: string; titulo: string; texto: string };
   mensagem: string;
 };
 
@@ -162,8 +163,6 @@ export const temas: Tema[] = [
     comoAjuda: [
       "Na terapia, a gente observa o que dispara a ansiedade, como o corpo reage e quais pensamentos sustentam o ciclo. Com a Terapia Cognitivo-Comportamental, você aprende ferramentas práticas, como respiração, reorganização de pensamentos e exposição gradual.",
       "Ao mesmo tempo, há espaço para entender de onde vem essa vigilância toda: histórias, cobranças e vínculos. Tudo no seu ritmo, sem forçar nada.",
-      "Quando o corpo adoece junto com as emoções (as chamadas doenças psicossomáticas), a terapia ajuda a entender essa ligação. Ela caminha ao lado do acompanhamento médico, nunca no lugar dele.",
-      "7 Curas (7Healings): metodologia integrativa criada pela Dra. Roberta Rocco que busca a origem emocional dos sintomas. A partir das memórias registradas no corpo desde a gestação, a técnica identifica e libera traumas e conflitos que geram ansiedade, dores, insônia e outros desequilíbrios, ativando a autocura natural do corpo.",
     ],
     mensagem: "Olá, Patrícia! Vim pelo seu site e gostaria de conversar sobre ansiedade.",
   },
@@ -276,6 +275,33 @@ export const temas: Tema[] = [
       "O atendimento é online, o que costuma deixar o jovem mais à vontade, no próprio quarto, no próprio ritmo.",
     ],
     mensagem: "Olá, Patrícia! Vim pelo seu site e gostaria de conversar sobre o atendimento de um(a) adolescente.",
+  },
+  {
+    slug: "dores-cronicas",
+    nome: "Dores crônicas",
+    chamada: "Quando a dor já virou parte da rotina.",
+    desenho: "pedras",
+    descricao:
+      "Terapia online para quem convive com dores crônicas e doenças psicossomáticas, com a psicóloga Patrícia Carrara (CRP 06/170253), ao lado do acompanhamento médico.",
+    intro:
+      "Dor que não passa cansa o corpo e também a cabeça. Estresse, ansiedade e emoções guardadas podem influenciar o jeito como a dor é sentida e vivida. A terapia ajuda a cuidar dessa parte, sempre junto com o acompanhamento médico.",
+    sinais: [
+      "Dores que voltam ou persistem, mesmo depois de exames e tratamentos",
+      "Sintomas que pioram em fases de estresse, ansiedade ou sobrecarga",
+      "Sono ruim, cansaço e tensão no corpo todo",
+      "Medo de que a dor limite o trabalho, as relações ou os planos",
+      "Sensação de não ser levado(a) a sério por viver algo que ninguém vê",
+    ],
+    comoAjuda: [
+      "Quando o corpo adoece junto com as emoções (as chamadas doenças psicossomáticas), a terapia ajuda a entender essa ligação: o que você sente no corpo, o que acontece na sua vida e como uma coisa influencia a outra. Ela caminha ao lado do acompanhamento médico, nunca no lugar dele.",
+    ],
+    destaque: {
+      chapeu: "Abordagem",
+      titulo: "7 Curas (7Healings)",
+      texto:
+        "Metodologia integrativa criada pela Dra. Roberta Rocco que busca a origem emocional dos sintomas. A partir das memórias registradas no corpo desde a gestação, a técnica identifica e libera traumas e conflitos que geram ansiedade, dores, insônia e outros desequilíbrios, ativando a autocura natural do corpo.",
+    },
+    mensagem: "Olá, Patrícia! Vim pelo seu site e gostaria de conversar sobre dores crônicas.",
   },
 ];
 

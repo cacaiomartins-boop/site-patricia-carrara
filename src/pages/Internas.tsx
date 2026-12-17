@@ -77,6 +77,21 @@ export function PaginaTema() {
       <Cabeca chapeu="Tema" intro={tema.intro} desenho={tema.desenho}>
         {tema.nome}
       </Cabeca>
+      {tema.destaque && (
+        <section className="bg-petroleo py-12 text-creme">
+          <div className="container-site max-w-3xl">
+            <p data-reveal className="text-[12px] font-semibold uppercase tracking-[0.2em] text-sol">
+              {tema.destaque.chapeu}
+            </p>
+            <h2 data-titulo className="mt-3 font-serif text-[clamp(1.9rem,4vw,2.6rem)] leading-tight !text-creme">
+              {tema.destaque.titulo}
+            </h2>
+            <p data-reveal className="mt-4 text-[1.05rem] leading-relaxed text-creme/90">
+              {tema.destaque.texto}
+            </p>
+          </div>
+        </section>
+      )}
       <section className="secao bg-creme">
         <div className="container-site grid gap-14 lg:grid-cols-2 lg:gap-20">
           <div>

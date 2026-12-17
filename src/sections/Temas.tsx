@@ -87,6 +87,22 @@ export function Temas() {
               </span>
             </Link>
           ))}
+          {temas
+            .filter((t) => t.destaque)
+            .map((t) => (
+              <Link
+                key={`d-${t.slug}`}
+                to={`/temas/${t.slug}`}
+                className="group flex w-[min(21rem,78vw)] flex-none snap-start flex-col rounded-3xl border border-ambar/40 bg-papel p-7 transition-[translate] duration-500 hover:-translate-y-1.5"
+              >
+                <p className="text-[12px] font-semibold uppercase tracking-[0.2em] text-ambar">{t.destaque!.chapeu}</p>
+                <h3 className="mt-5 text-[1.55rem]">{t.destaque!.titulo}</h3>
+                <p className="mt-2 flex-1 text-[15px] text-suave">Metodologia que busca a origem emocional dos sintomas.</p>
+                <span className="mt-6 inline-flex items-center gap-2 text-[14px] font-semibold text-petroleo transition-[gap] group-hover:gap-4">
+                  Saber mais <IconeSeta />
+                </span>
+              </Link>
+            ))}
           <div className="flex w-[min(21rem,78vw)] flex-none snap-start flex-col justify-center rounded-3xl bg-petroleo p-7 text-creme">
             <p className="font-serif text-[1.45rem] leading-tight">Também acolho</p>
             <ul className="mt-4 space-y-1.5 text-[15px] text-creme/85">
